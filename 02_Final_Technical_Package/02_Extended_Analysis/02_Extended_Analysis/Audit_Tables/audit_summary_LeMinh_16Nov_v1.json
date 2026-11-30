@@ -1,0 +1,200 @@
+{
+ "table2_edh_cells": 13,
+ "table2_edh_mismatch": 7,
+ "cap120": [
+  {
+   "site": "Tram_Xe_Buyt",
+   "n_configs_total": 361,
+   "n_per_system": "A:120/B:120/C:120",
+   "n_pareto": 91,
+   "rank1": "C-42",
+   "score1": 0.8539942123445857,
+   "rank2": "B-83",
+   "score2": 0.8529654277258734,
+   "margin_1_2": 0.001028784618712364,
+   "n_ties_at_top": 1,
+   "max_abs_dev_score_recomputed": 2.220446049250313e-16,
+   "n_overlap_with_official_cap40": 120,
+   "max_abs_diff_vs_official_cap40": 0.0,
+   "n_max_cfg": 120
+  },
+  {
+   "site": "Ga_Ha_Noi",
+   "n_configs_total": 361,
+   "n_per_system": "A:120/B:120/C:120",
+   "n_pareto": 208,
+   "rank1": "B-40",
+   "score1": 0.8450825229181467,
+   "rank2": "B-41",
+   "score2": 0.8445906927412836,
+   "margin_1_2": 0.0004918301768630506,
+   "n_ties_at_top": 1,
+   "max_abs_dev_score_recomputed": 2.220446049250313e-16,
+   "n_overlap_with_official_cap40": 120,
+   "max_abs_diff_vs_official_cap40": 0.0,
+   "n_max_cfg": 120
+  },
+  {
+   "site": "San_Bay_Honolulu",
+   "n_configs_total": 361,
+   "n_per_system": "A:120/B:120/C:120",
+   "n_pareto": 195,
+   "rank1": "B-80",
+   "score1": 0.829202015043252,
+   "rank2": "B-79",
+   "score2": 0.8284992060768335,
+   "margin_1_2": 0.0007028089664185,
+   "n_ties_at_top": 1,
+   "max_abs_dev_score_recomputed": 1.1102230246251565e-16,
+   "n_overlap_with_official_cap40": 120,
+   "max_abs_diff_vs_official_cap40": 0.0,
+   "n_max_cfg": 120
+  },
+  {
+   "site": "Sun_Devil_Stadium",
+   "n_configs_total": 361,
+   "n_per_system": "A:120/B:120/C:120",
+   "n_pareto": 113,
+   "rank1": "C-104",
+   "score1": 0.6529510017668434,
+   "rank2": "C-105",
+   "score2": 0.6506650665066507,
+   "margin_1_2": 0.0022859352601927174,
+   "n_ties_at_top": 1,
+   "max_abs_dev_score_recomputed": 1.1102230246251565e-16,
+   "n_overlap_with_official_cap40": 120,
+   "max_abs_diff_vs_official_cap40": 0.0,
+   "n_max_cfg": 120
+  }
+ ],
+ "sens_tests_per_cap_site": [
+  56
+ ],
+ "sens_n_families": 27,
+ "sens_values_per_family": {
+  "2": 26,
+  "4": 1
+ },
+ "sens_tests_per_family_total": 56,
+ "official_OAT_n_units": [
+  1
+ ],
+ "official_OAT_rows": 216,
+ "official_OAT_params": 9,
+ "stadium": [
+  {
+   "cap": "40",
+   "n_system_changed": "0",
+   "n_config_changed": "0",
+   "units_seen": "[40]"
+  },
+  {
+   "cap": "120",
+   "n_system_changed": "0",
+   "n_config_changed": "4",
+   "units_seen": "[87, 104, 120]"
+  }
+ ],
+ "bus_geometry": {
+  "L": 4,
+  "W": 1.6,
+  "H": 2.5,
+  "A_floor": 6.4,
+  "volume_m3": 16.0,
+  "cluster": 1.0
+ },
+ "honolulu_weights": {
+  "Safety": 0.42364236423642365,
+  "Comfort": 0.22702270227022706,
+  "Cost": 0.22702270227022706,
+  "Energy": 0.12231223122312233
+ },
+ "honolulu_pareto_size_cap120": 195,
+ "honolulu_danger_max_abs": 0.0,
+ "honolulu_range_comfort_pareto": [
+  0.1579306165732465,
+  0.2571580063626724
+ ],
+ "honolulu_range_EAC_pareto": [
+  0.0,
+  279614.08032910817
+ ],
+ "honolulu_rank1_cap40": "Baseline-0",
+ "heatwave_max_abs_diff": 0.0,
+ "heatwave_plus3": {
+  "Tram_Xe_Buyt": 0.815363380580772,
+  "Ga_Ha_Noi": 0.8837515527950309,
+  "San_Bay_Honolulu": 0.0094682623844872,
+  "Sun_Devil_Stadium": 0.8479374393727196
+ },
+ "hi": [
+  {
+   "site": "Tram_Xe_Buyt",
+   "f_sun": 0.0,
+   "model_baseline_danger_share_AT_mod_ge38_zone_state": 0.4522,
+   "NWS_HI_ge38_person_weighted": 0.5272,
+   "NWS_HI_ge39p4_person_weighted": 0.43,
+   "NWS_HI_ge38_hour_weighted": 0.537,
+   "ATmod_outdoor_with_solar_ge38": 0.3009,
+   "ATmod_outdoor_no_solar_ge38": 0.3009,
+   "mean_T_out": 30.8524,
+   "mean_RH_out": 75.234,
+   "mean_HI": 38.1724,
+   "mean_AT_mod_out_sun": 36.3896,
+   "mean_AT_mod_out_nosun": 36.3896,
+   "mean_Tbase_C": 31.3374,
+   "mean_AT_pop_C": 37.7101
+  },
+  {
+   "site": "Ga_Ha_Noi",
+   "f_sun": 0.0,
+   "model_baseline_danger_share_AT_mod_ge38_zone_state": 0.5684,
+   "NWS_HI_ge38_person_weighted": 0.5365,
+   "NWS_HI_ge39p4_person_weighted": 0.4392,
+   "NWS_HI_ge38_hour_weighted": 0.537,
+   "ATmod_outdoor_with_solar_ge38": 0.3111,
+   "ATmod_outdoor_no_solar_ge38": 0.3111,
+   "mean_T_out": 30.8524,
+   "mean_RH_out": 75.234,
+   "mean_HI": 38.2598,
+   "mean_AT_mod_out_sun": 36.4464,
+   "mean_AT_mod_out_nosun": 36.4464,
+   "mean_Tbase_C": 31.6958,
+   "mean_AT_pop_C": 38.6845
+  },
+  {
+   "site": "San_Bay_Honolulu",
+   "f_sun": 0.0,
+   "model_baseline_danger_share_AT_mod_ge38_zone_state": 0.0,
+   "NWS_HI_ge38_person_weighted": 0.0,
+   "NWS_HI_ge39p4_person_weighted": 0.0,
+   "NWS_HI_ge38_hour_weighted": 0.0,
+   "ATmod_outdoor_with_solar_ge38": 0.0,
+   "ATmod_outdoor_no_solar_ge38": 0.0,
+   "mean_T_out": 27.0223,
+   "mean_RH_out": 61.3097,
+   "mean_HI": 27.9345,
+   "mean_AT_mod_out_sun": 26.4344,
+   "mean_AT_mod_out_nosun": 26.4344,
+   "mean_Tbase_C": 27.7995,
+   "mean_AT_pop_C": 30.3328
+  },
+  {
+   "site": "Sun_Devil_Stadium",
+   "f_sun": 1.0,
+   "model_baseline_danger_share_AT_mod_ge38_zone_state": 0.6631,
+   "NWS_HI_ge38_person_weighted": 0.4776,
+   "NWS_HI_ge39p4_person_weighted": 0.3171,
+   "NWS_HI_ge38_hour_weighted": 0.4718,
+   "ATmod_outdoor_with_solar_ge38": 0.5397,
+   "ATmod_outdoor_no_solar_ge38": 0.4014,
+   "mean_T_out": 38.6032,
+   "mean_RH_out": 20.4859,
+   "mean_HI": 37.3667,
+   "mean_AT_mod_out_sun": 38.1345,
+   "mean_AT_mod_out_nosun": 36.5716,
+   "mean_Tbase_C": 38.6032,
+   "mean_AT_pop_C": 39.7019
+  }
+ ]
+}

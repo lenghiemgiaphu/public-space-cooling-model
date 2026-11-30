@@ -1,0 +1,37 @@
+﻿site,normalization,config,P_rank1
+Tram_Xe_Buyt,pooled (used in earlier draft),Baseline-0,0.0
+Tram_Xe_Buyt,pooled (used in earlier draft),A-2,0.9912
+Tram_Xe_Buyt,pooled (used in earlier draft),B-14,0.0028
+Tram_Xe_Buyt,pooled (used in earlier draft),C-7,0.006
+Tram_Xe_Buyt,per-draw local min-max,Baseline-0,0.0
+Tram_Xe_Buyt,per-draw local min-max,A-2,0.2589
+Tram_Xe_Buyt,per-draw local min-max,B-14,0.6835
+Tram_Xe_Buyt,per-draw local min-max,C-7,0.0576
+Tram_Xe_Buyt,deterministic local (4 cfg),B-14,1.0
+Ga_Ha_Noi,pooled (used in earlier draft),Baseline-0,1.0
+Ga_Ha_Noi,pooled (used in earlier draft),A-40,0.0
+Ga_Ha_Noi,pooled (used in earlier draft),B-40,0.0
+Ga_Ha_Noi,pooled (used in earlier draft),C-20,0.0
+Ga_Ha_Noi,per-draw local min-max,Baseline-0,0.0
+Ga_Ha_Noi,per-draw local min-max,A-40,0.2914
+Ga_Ha_Noi,per-draw local min-max,B-40,0.7086
+Ga_Ha_Noi,per-draw local min-max,C-20,0.0
+Ga_Ha_Noi,deterministic local (4 cfg),B-40,1.0
+San_Bay_Honolulu,pooled (used in earlier draft),Baseline-0,1.0
+San_Bay_Honolulu,pooled (used in earlier draft),A-1,0.0
+San_Bay_Honolulu,pooled (used in earlier draft),B-1,0.0
+San_Bay_Honolulu,pooled (used in earlier draft),C-1,0.0
+San_Bay_Honolulu,per-draw local min-max,Baseline-0,0.9155
+San_Bay_Honolulu,per-draw local min-max,A-1,0.0845
+San_Bay_Honolulu,per-draw local min-max,B-1,0.0
+San_Bay_Honolulu,per-draw local min-max,C-1,0.0
+San_Bay_Honolulu,deterministic local (4 cfg),Baseline-0,1.0
+Sun_Devil_Stadium,pooled (used in earlier draft),Baseline-0,0.8654
+Sun_Devil_Stadium,pooled (used in earlier draft),A-1,0.0
+Sun_Devil_Stadium,pooled (used in earlier draft),B-4,0.0
+Sun_Devil_Stadium,pooled (used in earlier draft),C-40,0.1346
+Sun_Devil_Stadium,per-draw local min-max,Baseline-0,0.0
+Sun_Devil_Stadium,per-draw local min-max,A-1,0.0
+Sun_Devil_Stadium,per-draw local min-max,B-4,0.0
+Sun_Devil_Stadium,per-draw local min-max,C-40,1.0
+Sun_Devil_Stadium,deterministic local (4 cfg),C-40,1.0

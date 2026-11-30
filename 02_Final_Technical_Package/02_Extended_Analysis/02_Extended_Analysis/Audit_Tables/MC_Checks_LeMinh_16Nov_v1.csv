@@ -1,0 +1,7 @@
+﻿check,result,detail
+"draws per (site,config) all == 10000",True,16 configs
+NaN in key columns,0,0 = OK
+re-run chunk 0 (500 draws) == stored samples [Tram_Xe_Buyt],True,max abs diff = 5.55e-17
+re-run chunk 0 (500 draws) == stored samples [Ga_Ha_Noi],True,max abs diff = 5.55e-17
+re-run chunk 0 (500 draws) == stored samples [San_Bay_Honolulu],True,max abs diff = 4.55e-19
+re-run chunk 0 (500 draws) == stored samples [Sun_Devil_Stadium],True,max abs diff = 5.55e-17
