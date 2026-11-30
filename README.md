@@ -187,7 +187,13 @@ Model rankings are decision support, not installation instructions. Before procu
 public-space-cooling-model/
 ├── 01_Final_Report/
 │   └── 19386.pdf                                  # submitted solution (summary sheet, report, memo, blog post, references, AI-use report)
-├── 02_Final_Technical_Package.zip                 # self-contained package (95 files); contents below
+├── 02_Final_Technical_Package                     # self-contained package (95 files); contents below
+|   ├── 01_Official_Model/                             # V2.4.0 model, parameter workbook, three weather files, official result CSVs
+|   ├── 02_Extended_Analysis/                          # exploratory: cap-120 scan, Monte Carlo, heatwave, rank tracking, figures
+|   ├── 03_Literature/                                 # contest statement, device specifications, literature register
+|   ├── 04_Audit_and_Corrections/                      # technical audit, C7 coefficient audit, corrected efficiency table
+|   ├── 05_Code_and_Reproducibility/                   # Tests/, Source_Code/, Historical_Logs/, Reproduction_Log.txt, requirements.txt
+|   └── MANIFEST_SHA256.txt  RELEASE_STATUS.md  CHANGELOG.md  README.md  99_Archive_HASHES.txt
 ├── 03_Verification_and_Figures/
 │   ├── fig01_pareto_tradeoff.png                  # + Figure_1_Verification_Dossier_V2.4.0.pdf
 │   ├── fig02_edh38_efficiency.png                 # + Figure_2_Verification_Dossier_V2.4.0.pdf
@@ -198,13 +204,6 @@ public-space-cooling-model/
 │   └── ValidationChecks_Team19386_14Nov_v2.4.0.csv            # automated invariant checks
 └── README.md
 
-02_Final_Technical_Package.zip  →  Team19386_Final_Technical_Package_16Nov2026/
-├── 01_Official_Model/                             # V2.4.0 model, parameter workbook, three weather files, official result CSVs
-├── 02_Extended_Analysis/                          # exploratory: cap-120 scan, Monte Carlo, heatwave, rank tracking, figures
-├── 03_Literature/                                 # contest statement, device specifications, literature register
-├── 04_Audit_and_Corrections/                      # technical audit, C7 coefficient audit, corrected efficiency table
-├── 05_Code_and_Reproducibility/                   # Tests/, Source_Code/, Historical_Logs/, Reproduction_Log.txt, requirements.txt
-└── MANIFEST_SHA256.txt  RELEASE_STATUS.md  CHANGELOG.md  README.md  99_Archive_HASHES.txt
 ```
 
 Venue identifiers in code and CSV files: `Tram_Xe_Buyt` (Bus Shelter), `Ga_Ha_Noi` (Railway Station), `San_Bay_Honolulu` (Honolulu Airport), `Sun_Devil_Stadium`.
