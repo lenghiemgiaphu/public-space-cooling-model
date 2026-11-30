@@ -1,0 +1,85 @@
+﻿site,system,n_units,metric,workbook_reference,python_v2_4_0,absolute_error,relative_error_pct,note
+Tram_Xe_Buyt,Baseline,0,AT_mod TB (°C),37.7257,37.71014760258954,-0.015552397410466767,-0.0412249405855074,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,Danger share,0.454332,0.4521686043425174,-0.0021633956574826363,-0.4761706543854794,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,EDH38,8248.6,8173.401240467972,-75.19875953202882,-0.9116548206002087,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,Electricity kWh,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,CO2 kg,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,Baseline,0,EAC USD,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,A,1,AT_mod TB (°C),37.6268,37.37716884395561,-0.24963115604439423,-0.6634397717701059,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,A,1,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,A,1,Danger share,0.44544,0.4272674788979136,-0.018172521102086392,-4.0796787675301704,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,A,1,EDH38,7925.8,7590.524418111866,-335.2755818881342,-4.230179690228547,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,A,1,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,B,1,AT_mod TB (°C),37.4648,37.4630745311451,-0.001725468854900214,-0.004605573377944668,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,B,1,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,B,1,Danger share,0.423409,0.4239661304878696,0.0005571304878695948,0.13158210804909554,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,B,1,EDH38,7032.0,7019.400076950567,-12.599923049432618,-0.17917979308066864,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,C,1,AT_mod TB (°C),37.2969,37.30524677263285,0.008346772632847888,0.02237926646141606,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,C,1,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,C,1,Danger share,0.406116,0.4058767319636885,-0.00023926803631146853,-0.05891618067534117,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Tram_Xe_Buyt,C,1,EDH38,6225.5,6250.674285856401,25.174285856401184,0.4043737186796431,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,AT_mod TB (°C),38.7053,38.68451534494109,-0.020784655058911028,-0.05369976478392113,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,Danger share,0.571155,0.5684472049689442,-0.002707795031055782,-0.4740911015496288,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,EDH38,162349.9,160824.92711203962,-1524.972887960379,-0.9393124898508586,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,Electricity kWh,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,CO2 kg,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,Baseline,0,EAC USD,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,A,8,AT_mod TB (°C),38.6651,38.17690335490229,-0.488196645097716,-1.2626286886564781,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,A,8,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,A,8,Danger share,0.565909,0.5632437267080745,-0.002665273291925452,-0.47097206298635497,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,A,8,EDH38,160500.4,159026.02480779163,-1474.375192208361,-0.9186115375465489,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,A,8,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,B,8,AT_mod TB (°C),38.5558,38.03222243551384,-0.5235775644861604,-1.357973546097242,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,B,8,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,B,8,Danger share,0.554368,0.5537540372670808,-0.0006139627329191377,-0.11075003119212107,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,B,8,EDH38,152744.2,152134.63652216672,-609.5634778332897,-0.39907471303872066,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,C,8,AT_mod TB (°C),38.369,37.98849726842891,-0.3805027315710916,-0.9916931157212636,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,C,8,Comfort share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,C,8,Danger share,0.534924,0.5389267080745341,0.004002708074534178,0.7482760307135553,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Ga_Ha_Noi,C,8,EDH38,140536.9,141766.3193005284,1229.4193005284178,0.8748017784143651,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,AT_mod TB (°C),30.3499,30.332757174657843,-0.01714282534215883,-0.0564839598883648,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,Comfort share,0.157034,0.1579306165732465,0.0008966165732464948,0.5709697092645508,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,Danger share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,EDH38,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,Electricity kWh,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,CO2 kg,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,Baseline,0,EAC USD,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,A,14,AT_mod TB (°C),30.344,29.988078191064027,-0.3559218089359746,-1.1729561327971743,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,A,14,Comfort share,0.15773,0.1603740594859365,0.0026440594859364897,1.6763199682599945,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,A,14,Danger share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,A,14,EDH38,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,A,14,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,B,14,AT_mod TB (°C),30.2156,29.56784753408689,-0.6477524659131078,-2.1437683379218275,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,B,14,Comfort share,0.169428,0.1704173610059082,0.0009893610059082125,0.5839418548930594,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,B,14,Danger share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,B,14,EDH38,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,C,14,AT_mod TB (°C),30.0381,29.444484696783697,-0.5936153032163034,-1.9762078933631066,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,C,14,Comfort share,0.182845,0.1835933949401606,0.0007483949401606016,0.40930566335453616,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,C,14,Danger share,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+San_Bay_Honolulu,C,14,EDH38,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,AT_mod TB (°C),40.3796,39.7018805507345,-0.6777194492655028,-1.678370883479536,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,Comfort share,0.006354,0.0073991705472752,0.0010451705472751998,16.449017111665086,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,Danger share,0.718322,0.6631220548460294,-0.05519994515397064,-7.684568362652215,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,EDH38,6755298.0,5731923.026125829,-1023374.9738741713,-15.149220269397015,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,Electricity kWh,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,CO2 kg,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,Baseline,0,EAC USD,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,A,40,AT_mod TB (°C),40.3747,39.63262130741545,-0.7420786925845491,-1.8379794588803116,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,A,40,Comfort share,0.006354,0.0074654741531077,0.0011114741531076996,17.492511065591746,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,A,40,Danger share,0.718015,0.6627223268747509,-0.0552926731252491,-7.700768525065508,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,A,40,EDH38,6749650.0,5729315.941871623,-1020334.0581283774,-15.116843956773721,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,A,40,Water L,0.0,0.0,0.0,,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,B,40,AT_mod TB (°C),40.2788,36.68887938088054,-3.5899206191194537,-8.912680167034406,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,B,40,Comfort share,0.006543,0.0110811873349064,0.0045381873349064,69.35942740190127,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,B,40,Danger share,0.70978,0.6098720354687872,-0.09990796453121276,-14.075905848461884,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,B,40,EDH38,6606752.0,5092651.255828075,-1514100.744171925,-22.917475094750415,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,C,40,AT_mod TB (°C),40.0669,34.99127917904838,-5.07562082095162,-12.667865048086128,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,C,40,Comfort share,0.007058,0.0262794021090553,0.019221402109055298,272.33496895799516,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,C,40,Danger share,0.692589,0.5025026253760946,-0.19008637462390543,-27.445768648347784,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.
+Sun_Devil_Stadium,C,40,EDH38,6297654.0,4010695.165464096,-2286958.834535904,-36.31445669349101,Reference values are V2.3.2 static audit-sheet outputs; deltas include the newly required model corrections.

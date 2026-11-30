@@ -1,0 +1,5 @@
+﻿scenario,Tbase_offset_C,mean_AT_C,comfort_share,danger_share,interpretation,occupancy_mean_capped,occupancy_mean_uncapped,occupancy_reduction_pct,hours_clipped_fraction,uncapped_comfort_share,uncapped_danger_share
+Tbase_equals_Tout,0.0,39.7018805507345,0.007399170547275239,0.6631220548460294,Physical base case; stadium roof/glass/wall=0,,,,,,
+diagnostic_Tbase_plus_1C,1.0,40.94307385697655,0.0037257151910532016,0.7561328704432253,Diagnostic +temperature perturbation only; not a validated alternate stadium heat-balance model,,,,,,
+diagnostic_Tbase_plus_2C,2.0,42.195765752779536,0.0006344311920003913,0.8225890707229836,Diagnostic +temperature perturbation only; not a validated alternate stadium heat-balance model,,,,,,
+n_max_5000_cap_vs_uncapped,0.0,39.7018805507345,0.007399170547275239,0.6631220548460294,Occupancy-weighted diagnostic; physical outdoor Tbase remains Tout,1857.535121328225,2233.3333333333335,16.82678561216904,0.25,0.0073415673115823045,0.6541967111682254

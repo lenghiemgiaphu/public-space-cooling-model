@@ -1,0 +1,5 @@
+﻿site,file,rows,columns,timestamp_start,timestamp_end,duplicate_timestamps,missing_cells,imputed_rows,operating_rows,T_min_C,T_mean_C,T_max_C,RH_min_pct,RH_max_pct,GHI_max_Wm2,direct_horizontal_max_Wm2,DNI_valid_fraction,DNI_est_p95_valid_Wm2
+Tram_Xe_Buyt,WeatherData_Ga_Ha_Noi_GiaPhu_08Nov_v1(1).csv,54792,11,2020-06-01 00:00:00,2026-08-31 23:00:00,0,0,0,7728,6.5,24.53991458607096,41.2,22.0,100.0,949.0,823.0,0.43230763615126294,738.2293193121753
+Ga_Ha_Noi,WeatherData_Ga_Ha_Noi_GiaPhu_08Nov_v1(1).csv,54792,11,2020-06-01 00:00:00,2026-08-31 23:00:00,0,0,0,7728,6.5,24.53991458607096,41.2,22.0,100.0,949.0,823.0,0.43230763615126294,738.2293193121753
+San_Bay_Honolulu,WeatherData_Honolulu_International_Airport_GiaPhu_08Nov_v1(1).csv,54792,11,2020-06-01 00:00:00,2026-08-31 23:00:00,0,0,0,7728,14.3,24.150540224850346,32.1,29.0,100.0,1021.0,922.0,0.44433493940721275,889.321692969026
+Sun_Devil_Stadium,WeatherData_Sun_Devil_Stadium_GiaPhu_08Nov_v1(2).csv,54792,11,2020-06-01 00:00:00,2026-08-31 23:00:00,0,0,0,7728,-0.7,24.848886698788142,47.2,2.0,100.0,1057.0,947.0,0.4310848299021755,933.3598302022256
