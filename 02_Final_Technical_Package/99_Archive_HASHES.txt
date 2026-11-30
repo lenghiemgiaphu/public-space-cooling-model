@@ -1,0 +1,3 @@
+Original archives (omitted from this LITE zip for the 30 MiB upload limit; the full package keeps them in 99_Archive/Original_Archives):
+aec7481d4015e7403c9a2611c9ec0501847674eccce0296e7a4b3ef488c4bd99  99_Archive/Original_Archives/HiMCM_2026_ProblemB_Team19386-20261115T100714Z-1-001.zip
+4a3ac95276d42a7698f3d552a7e0b4426eb77ffaeb506bb0e263632bb1d71a04  99_Archive/Original_Archives/HiMCM_ExtendedPackage_Team19386_LeMinh_16Nov_v1.zip
