@@ -1,0 +1,15 @@
+[    0.8s] === part 3 ===
+[    6.2s] heatwave Tram_Xe_Buyt done
+[    9.9s] heatwave Ga_Ha_Noi done
+[   13.7s] heatwave San_Bay_Honolulu done
+[   16.7s] heatwave Sun_Devil_Stadium done
+[   16.7s] saved HeatwaveScenarios_LeMinh_15Nov_v1.csv  (48 rows)
+[   16.7s] === part 4 ===
+[   17.7s] saved ShelterWindSweep_LeMinh_15Nov_v1.csv  (30 rows)
+[   17.7s] === part 5 ===
+[   19.5s] saved SurfaceGrid_LeMinh_15Nov_v1.csv  (700 rows)
+[   19.5s] === part 2 ===
+[   19.5s] độ nhạy: 114 lượt chạy x 4 địa điểm
+[  171.4s] saved Sensitivity_RankTracking_LeMinh_15Nov_v1.csv  (456 rows)
+[  171.4s] saved Sensitivity_RankTracking_Summary_LeMinh_15Nov_v1.csv  (8 rows)
+[  171.4s] DONE

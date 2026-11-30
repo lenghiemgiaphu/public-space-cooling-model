@@ -1,0 +1,12 @@
+[    2.7s] kiểm tra identity-draw == mô hình tất định: OK
+[   27.2s] 8/80 khối xong
+[   50.6s] 16/80 khối xong
+[   74.2s] 24/80 khối xong
+[  101.2s] 32/80 khối xong
+[  124.1s] 40/80 khối xong
+[  147.5s] 48/80 khối xong
+[  170.5s] 56/80 khối xong
+[  191.8s] 64/80 khối xong
+[  210.6s] 72/80 khối xong
+[  230.1s] 80/80 khối xong
+[  233.6s] DONE  N=10000 draws/site  -> MonteCarloSummary_LeMinh_15Nov_v1.csv , MonteCarloSamples_LeMinh_15Nov_v1.csv.gz
